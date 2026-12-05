@@ -1,59 +1,60 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB6E1,50:C9A0F5,100:9AD0F5&height=200&section=header&text=hi,%20I'm%20Kirsten%20✨&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=she/her%20·%20curious%20person%20·%20learning%20CS%20·%20the%20journey%20is%20long%20but%20it's%20a%20real%20one&descSize=18&descAlignY=55" width="100%"/>
 
-I'm a community taught developer working toward my Bachelor's in Computer Science, while building real things in Laravel, PHP, and Python. I like to learn things, and read good and bad books 💕✨
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8BDD0,50:C9B6DF,100:B9CADF&height=180&section=header&text=hi,%20I'm%20Kirsten&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=developer%20%26%20computer%20science%20student&descSize=16&descAlignY=62" width="100%"/>
+
+✧ ˚ · .　　. · ˚ ✧
+
+I'm a developer currently pursuing my Bachelor's in Computer Science.
+
+I'm interested in backend development, software engineering,
+and understanding how things work beneath the surface.
+
+I also love books, mathematics and learning things simply
+because I find them interesting. ♡
 
 </div>
 
 ---
 
-### 💜 currently
+### ୨୧ currently
 
-- 🎓 Working toward my CS Bachelor's
-- 🐘 Laravel, Filament, and the OctoberCMS ecosystem
-- 🐍 Sharpening Python (and picking up Go) on [boot.dev](https://boot.dev)
+- 🎓 Working toward my Bachelor's in Computer Science.
+- 🐘 Working with PHP, Laravel and OctoberCMS.
+- 🐍 Learning Python and Go through [Boot.dev](https://www.boot.dev/u/fuascailt).
+- 🐧 Exploring Linux, networking and infrastructure.
+- 📖 Strengthening my mathematical and computer science foundations.
 
-### 🛠️✨ what I actually use now
+### ୨୧ my toolbox
 
 <div align="center">
 
-![PHP](https://skillicons.dev/icons?i=php)
-![Laravel](https://skillicons.dev/icons?i=laravel)
-![Python](https://skillicons.dev/icons?i=python)
-![Java](https://skillicons.dev/icons?i=java)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Docker](https://skillicons.dev/icons?i=docker)
-![VSCode](https://skillicons.dev/icons?i=vscode)
+[![Technologies](https://skillicons.dev/icons?i=php,laravel,python,java,js,mysql,html,css,git,docker,linux,vscode&perline=6)](https://skillicons.dev)
 
 </div>
 
+### ୨୧ my little corner of the internet
+
 <div align="center">
 
-*started with JS, React, and Tailwind. still love HTML/CSS. these days it's mostly Laravel, PHP, and Python*
+[![Website](https://img.shields.io/badge/Website-C9B6DF?style=for-the-badge&logoColor=white)](https://kirstyconsole.dev)
+[![Digital Garden](https://img.shields.io/badge/Digital_Garden-E8BDD0?style=for-the-badge&logoColor=white)](https://kaysgarden.xyz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-B9CADF?style=for-the-badge&logoColor=white)](https://linkedin.com/in/kmcochrane)
 
 </div>
 
-### 💗 a few things I've built
-
-- [`niapays`](https://github.com/ofthewildfire/niapays) — an OctoberCMS donation plugin using Stripe Elements
-- [`throne-of-glass-mini-qoutes-api`](https://github.com/ofthewildfire/throne-of-glass-mini-qoutes-api) — a quotes API for the ToG fantasy series, because nerdy stuff deserves an API too
-
-### 💌 find me elsewhere
-
-[![Website](https://img.shields.io/badge/kirstyconsole.dev-C9A0F5?style=for-the-badge&logo=About.me&logoColor=white)](https://kirstyconsole.dev)
-[![Twitter](https://img.shields.io/badge/-@km__fsdev-FFB6E1?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/km_fsdev)
-[![LinkedIn](https://img.shields.io/badge/-kmcochrane-9AD0F5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kmcochrane)
-
-<br/>
+---
 
 <div align="center">
+
+✧ ˚ · .　　. · ˚ ✧
+
+**Be kind. Stay curious.**
 
 *✨ "Do unto others as you would have them do unto you." ✨*
 
+*Soli Deo Gloria.*
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9AD0F5,50:C9A0F5,100:FFB6E1&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B9CADF,50:C9B6DF,100:E8BDD0&height=90&section=footer" width="100%"/>
