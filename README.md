@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8BDD0,50:C9B6DF,100:B9CADF&height=180&section=header&text=hi,%20I'm%20Kirsten&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=developer%20%26%20computer%20science%20student&descSize=16&descAlignY=62" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8BDD0,50:C9B6DF,100:B9CADF&height=180&section=header&text=hi,%20I'm%20Kirsten&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=developer%20%C2%B7%20computer%20science%20student&descSize=16&descAlignY=62" width="100%"/>
+
 
 ✧ ˚ · .　　. · ˚ ✧
 
