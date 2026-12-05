@@ -1,9 +1,7 @@
 
 <div align="center">
 
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8BDD0,50:C9B6DF,100:B9CADF&height=180&section=header&text=hi,%20I'm%20Kirsten&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=developer%20%C2%B7%20computer%20science%20student&descSize=16&descAlignY=62" width="100%"/>
-
 
 ✧ ˚ · .　　. · ˚ ✧
 
@@ -23,7 +21,7 @@ because I find them interesting. ♡
 
 - 🎓 Working toward my Bachelor's in Computer Science.
 - 🐘 Working with PHP, Laravel and OctoberCMS.
-- 🐍 Learning Python and Go through [Boot.dev](https://www.boot.dev/u/fuascailt).
+- 🐍 Learning Python and Go.
 - 🐧 Exploring Linux, networking and infrastructure.
 - 📖 Strengthening my mathematical and computer science foundations.
 
@@ -32,6 +30,22 @@ because I find them interesting. ♡
 <div align="center">
 
 [![Technologies](https://skillicons.dev/icons?i=php,laravel,python,java,js,mysql,html,css,git,docker,linux,vscode&perline=6)](https://skillicons.dev)
+
+</div>
+
+### ୨୧ learning journal
+
+<div align="center">
+
+*Learning a little more every day. ♡*
+
+<a href="https://www.boot.dev/u/fuascailt">
+  <img src="https://api.boot.dev/v1/users/public/a0ccaed1-4028-4f10-ba25-fb6bbea6a798/thumbnail" alt="My Boot.dev progress" width="400"/>
+</a>
+
+<br/>
+
+[Boot.dev](https://www.boot.dev/u/fuascailt) · [Laracasts](https://laracasts.com/@fuascailt) · [OSSU](https://github.com/ossu/computer-science) · [Borr](https://borr.dev/)
 
 </div>
 
